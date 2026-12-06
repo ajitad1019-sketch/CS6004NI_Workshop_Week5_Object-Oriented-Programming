@@ -2,4 +2,5 @@
   <Project Path="Task 1 Encapsulation/Task 1 Encapsulation.csproj" />
   <Project Path="Task 2 Inheritance/Task 2 Inheritance.csproj" />
   <Project Path="Task 3  Polymorphism/Task 3  Polymorphism.csproj" />
+  <Project Path="Task 4  Abstraction/Task 4  Abstraction.csproj" />
 </Solution>
